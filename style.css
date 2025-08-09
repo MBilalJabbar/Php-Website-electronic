@@ -1,0 +1,164 @@
+ /*nave start*/
+.header_all{
+	background: #101010d4;
+}
+.bulb-icon{
+	color: #ff7617 !important;
+	font-size: 40px;
+	margin-right: 12px;
+}
+.bulb-elec{
+	font-size: 35px;
+	line-height: 53px;
+	font-weight: 500;
+}
+
+.header_btn{
+	margin-left: 234px;
+	font-size: 19px;
+	line-height: 18px;
+	font-weight: 500;
+}
+
+.nav_link_btn{
+	margin: 7px;
+}
+.nav_link_btn:hover{
+	color: #ff7617 !important;
+	border-bottom: 2px solid #ff7617;
+}
+
+.phone-icon{
+	margin-bottom: 7px !important;
+	color: #ff7617 !important;
+	font-size: 18px;
+ /*	font-weight: 600;*/
+	margin-right: 12px;
+}
+.phone-hov:hover{
+	color: #ff7617 !important;
+}
+ /*carousle seccetion*/
+
+ /*our services*/
+.ser-card{
+	background: whitesmoke;
+	border-radius: 0px;
+	border: none;
+}
+
+.Service-icon{
+	margin-left: 12px;
+	margin-top: 23px;
+	color: #ff7617 !important;
+	font-size: 60px;
+
+}
+.ser-heading{
+	font-size: 30px;
+	font-weight: 500;
+
+}
+.ser-para{
+	font-size: 18px;
+	line-height: 28px;
+	color: #575757;
+}
+.read-btn{
+	color: #ff7617;
+	font-size: 20px;
+	line-height: 28px;
+	font-weight: 700;
+
+}
+
+ /*about us*/
+.abt-para{
+	font-size: 22px;
+	line-height: 28px;
+	color: #515151;
+}
+.read-btn-outline{
+	border: none;
+	border-radius: 0px;
+	background: #ff7617;
+	color: #ffffff;
+	font-size: 20px;
+	line-height: 38px;
+	font-weight: 700;
+}
+
+.bg_oran{
+	background: #ff7617;
+}
+.col_oran{
+	color: #ff7617;
+	width:150px;
+	height: 150px;
+	position: relative;
+}
+.m50{
+	position: absolute;
+	top: 12px;
+	top: 53px;
+    left: 22px;
+    right: 12px;
+}
+
+.icon-plug{
+	color: #ff7617 !important;
+	font-size: 60px;
+}
+
+
+.bg_white{
+	background: whitesmoke;
+}
+
+.pos-reletive{
+	position: relative;
+}
+.pos-reletive::after{
+	content: "";
+	display: block;
+	clear: both;
+}
+.pos-absolute{
+	position: absolute;
+ /*	bottom: 45px;*/
+	top: 265px;
+	width: 100px;
+    height: 50px;
+    line-height: 50px;
+}
+.bolg_h{
+	width: 100px;
+    height: 50px;
+    line-height: 50px
+}
+
+
+.bolg_p{
+	position: absolute;
+	bottom:264px;
+	left:8px;
+	background:#ff7617 !important;
+	/*	top: 150px !important;*/
+	width: 100px;
+    height: 50px;
+    line-height: 50px
+}
+
+
+/*footer*/
+.form_search{
+	border-radius: 0px;
+	border: none;
+}
+
+.footer_p{
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 26px;
+    color: #575757;
+}
